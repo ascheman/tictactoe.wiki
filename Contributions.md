@@ -1,0 +1,1 @@
+There is already a nice contribution to the topic by [Hackerspace Frankfurt](https://hackerspace-ffm.de/wiki/index.php?title=Drawbot@MfK#Setup_f.C3.BCr_The_Ultimate_TicTacToe_Challenge)
