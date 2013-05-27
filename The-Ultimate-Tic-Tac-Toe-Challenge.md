@@ -69,10 +69,10 @@ Sinnvoll erscheint aktuell eine Firma oder andere Organisation (Hochschule, IHK,
 
 - Veranstaltungsort:
   - Ein großer Raum mit Beamer für alle Teilnehmer für die Eröffnung und ein Abschluss-Plenum
-  - Mehrere kleine(re) Räume für die Teams mit
-    - großer Besprechungs-Tisch oder mehrere Schreibtische
-    - White-Board oder Flip-Chart
-- Leibliches Wohl (Maximalforderung):
+  - Mehrere kleine(re) Räume für die Teams mit großem Besprechungs-Tisch oder mehreren Schreibtischen
+  - White-Boards und/oder Flip-Charts
+  - WLAN + Internet-Zugang
+- Leibliches Wohl (Maximalforderung, es darf auch etwas weniger sein):
   - Vormittags als Starter ein paar Brötchen
   - Mittags Pizza
   - Nachmittags ein paar Kaffee-Stückchen
