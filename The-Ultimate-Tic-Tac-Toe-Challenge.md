@@ -63,7 +63,7 @@ Die folgenden Aspekte sind als Themenvorschläge für die unterschiedlichen Work
 
 # Location und Teilnehmer
 
-Ein erster Durchlauf soll im Spät-Herbst 2013 im Rhein-Main-Gebiet (DA oder F) als gemeinsames Event der Java User Groups Darmstadt und Frankfurt und weiterer interessierter Gruppen stattfinden (ca. November 2013). Wir sind aktuell auf der Suche nach einem geeigneten Ort und Sponsor(en). Wir denken an *ca. 35-40 Teilnehmer*.
+Ein erster Durchlauf soll im Winter 2013/14 im Rhein-Main-Gebiet (DA oder F) als gemeinsames Event der Java User Groups Darmstadt und Frankfurt und weiterer interessierter Gruppen stattfinden. Wir sind aktuell auf der Suche nach einem geeigneten Ort und Sponsor(en). Wir denken an *ca. 35-40 Teilnehmer*.
 
 Sinnvoll erscheint aktuell eine Firma oder andere Organisation (Hochschule, IHK, Stadt, ...), die folgendes zur Verfügung stellt
 
