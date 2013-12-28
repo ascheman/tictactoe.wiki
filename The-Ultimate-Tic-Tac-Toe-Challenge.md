@@ -49,17 +49,18 @@ Die folgenden Aspekte sind als Themenvorschläge für die unterschiedlichen Work
 
 (Entwurf)
 
-- 10:00 Eröffnung/Begrüßung, Vorstellung des gemeinsamen Start-Punktes
-- 10:10 Vorstellung von Aspekten/Ideen für Workshops in 2-Minuten Pitches 
-- 10:40 Wahl der Top 5 (oder 7 oder 8 oder 10, je nach Interessen/Räumen) als konkrete Aspekte für die einzelnen Teams und Verteilung auf die Räume
-- 10:45 Los geht's
+- 08:30 Einschalten der Kaffeemaschine, gemeinsames Frühstück der Schlaflosen
+- 09:00 Eröffnung/Begrüßung, Vorstellung des gemeinsamen Start-Punktes
+- 09:10 Vorstellung von Aspekten/Ideen für Workshops in 2-Minuten Pitches 
+- 09:40 Wahl der Top 5 (oder 7 oder 8 oder 10, je nach Interessen/Räumen) als konkrete Aspekte für die einzelnen Teams und Verteilung auf die Räume
+- 09:45 Los geht's
 - 13:00 Große Stärkung (Pizza oder was Hacker sonst so zum Leben brauchen)
 - 13:30 Und weiter (falls man nicht eh' am Laptop gegessen hat)
 - 15:30 Kleine Pause: Schnell einen Kaffee und ein Stückchen holen
-- 15:45 Letzter Schliff oder mal gucken, was die anderen so treiben?
-- 17:00 Ergebnisse im kleinen Kreis mit den Nachbar-Teams austauschen und integrieren?
-- 17:45 Großes Plenum: Vorführung einiger Resultate, Feedback
-- 18:30 Ab nach Hause oder in der Kneipe um die Ecke weiter coden?
+- 16:30 Letzter Schliff oder nochmal gucken, was die anderen so treiben?
+- 17:30 Ergebnisse im kleinen Kreis mit den Nachbar-Teams austauschen und integrieren?
+- 18:15 Großes Plenum: Vorführung einiger Resultate, Feedback
+- 19:00 Ab nach Hause oder in der Kneipe um die Ecke weiter coden?
 
 # Location und Teilnehmer
 
