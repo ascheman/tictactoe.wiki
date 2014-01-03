@@ -84,6 +84,10 @@ Das Event kann auch aus mehreren Quellen leben:
 - Location z.B. durch Hochschule, IHK, Stadt/Schulen/VHS/..., 
 - Essen/Getränke durch verschiedene Firmen/Vereine?
 
+# Geplante/Durchgeführte Events
+
+- http://jugda.wordpress.com/termine/tic-tac-toe/ (JUGs DA/F/MA: 15.02.2014)
+
 # Weitere Beiträge
 
 [Bestehende Beiträge](Contributions)
